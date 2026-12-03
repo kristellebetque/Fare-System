@@ -66,7 +66,7 @@ class Tricycle(Vehicle):
         return self.__barangay
         
     def set_barangay(self, new_barangay):
-        self.__barangay = new_barangay)
+        self.__barangay = new_barangay
        
     def compute_fare(self, distance_km):
         if distance_km <= 2 and distance_km > 0:
@@ -82,5 +82,11 @@ class Tricycle(Vehicle):
            
 
 # ===== Test code (Part 6 only) =====
-
-    
+jeep = Jeepney("NXT 4521", 22, "Cubao - Quiapo")
+trike = Tricycle("TRX 108", 3, "San Isidro")
+print(jeep.describe())
+print(f"Jeepney fare, 3 km: {jeep.compute_fare(3):.2f}")
+print(f"Jeepney fare, 10 km: {jeep.compute_fare(10):.2f}")
+print(trike.describe())
+print(f"Tricycle fare, 2 km: {trike.compute_fare(2):.2f}")
+print(f"Tricycle fare, 5 km: {trike.compute_fare(5):.2f}")
