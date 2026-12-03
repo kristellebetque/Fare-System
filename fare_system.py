@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors:
+# Authors: (write your full names here)
 # Section: 9-Lithium
 
 from abc import ABC, abstractmethod
@@ -36,6 +36,10 @@ class Vehicle(ABC):
 
 # ===== Jeepney class (Developer A) =====
 
-# ==== Tricycle class (Developer B) =====
 
+# ==== Tricycle class (Developer B) =====
+            
+            
 # ===== Test code (Part 6 only) =====
+
+    
